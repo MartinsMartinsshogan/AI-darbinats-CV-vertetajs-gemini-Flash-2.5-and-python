@@ -1,0 +1,22 @@
+VĀRDS: Anna Kalniņa
+KONTAKTS: anna.kalnina@email.com | +371 20XXXXXX
+
+KOPSAVILKUMS:
+Vairāk nekā 7 gadu pieredze kā Python Inženieris, specializējoties augstas veiktspējas datu sistēmu izstrādē un uzturēšanā AWS vidē. Eksperts Docker un Kubernetes orķestrēšanā.
+
+PIEREDZE:
+Vadošais Datu Inženieris | DataFlow Latvija (2018 - Pašlaik)
+* Izstrādāja un uzturēja visas uzņēmuma datu cauruļvadus, izmantojot Python/Pandas.
+* Vadīja migrāciju no lokāliem serveriem uz AWS (izmantojot EC2, S3, Aurora PostgreSQL).
+* Ieviesa pilnīgu CI/CD plūsmu, izmantojot GitLab CI un Kubernetes klasterus.
+* Mentēja 4 jaunākos inženierus.
+
+PRASMES:
+* Programmēšana: Python (7 gadi), Go
+* Mākoņpakalpojumi: AWS (Eksperts: S3, EC2, Lambda, EKS)
+* Datu Bāzes: PostgreSQL (SQL), Redis (NoSQL)
+* DevOps: Docker, Kubernetes, Terraform, Git
+* Valodas: Latviešu (Dzimtā), Angļu (Teicama)
+
+IZGLĪTĪBA:
+Datorzinātņu Maģistra Grāds | Rīgas Tehniskā Universitāte

@@ -1,0 +1,19 @@
+AMATS: Vadošais Python Izstrādātājs / Datu Inženieris
+
+UZŅĒMUMS: TechSolutions SIA
+
+PRASĪBAS:
+TechSolutions meklē pieredzējušu Vadošo Programmatūras Inženieri, lai pievienotos mūsu Datu Platformas komandai.
+
+Galvenās Prasības un Pieredze:
+1. Vismaz 5 gadu profesionālā pieredze ar Python.
+2. Padziļinātas zināšanas par mākoņpakalpojumiem: AWS (EC2, S3, Lambda).
+3. Pieredze ar konteineru virtualizāciju (Docker) un orķestrēšanu (Kubernetes).
+4. Pieredze darbā ar SQL un NoSQL datu bāzēm (PostgreSQL, MongoDB).
+5. Spēcīgas iemaņas CI/CD, Git un automatizētajā testēšanā.
+6. Lieliskas latviešu un angļu valodas zināšanas.
+
+Atbildības:
+* Izstrādāt un uzturēt augstas veiktspējas datu cauruļvadus (data pipelines).
+* Vadīt jaunu API dizainu un implementāciju.
+* Mentēt jaunākos komandas locekļus un nodrošināt koda kvalitātes standartus.

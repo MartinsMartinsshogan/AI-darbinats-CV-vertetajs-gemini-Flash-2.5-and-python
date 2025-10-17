@@ -1,0 +1,22 @@
+VĀRDS: Jānis Bērziņš
+KONTAKTS: janis.berzins@email.com | +371 21XXXXXX
+
+KOPSAVILKUMS:
+6 gadu pieredze IT sistēmu izstrādē. Spēcīgs programmēšanas un datu bāzu pamatprasībās, bet ar fokusu uz lokālo un Azure vidi. Meklēju iespēju pāriet uz Vadošā Inženiera lomu.
+
+PIEREDZE:
+Programmatūras Izstrādātājs | FinTech Riga (2019 - Pašlaik)
+* Izstrādāja uzņēmuma iekšējos rīkus, izmantojot C# un Python (3 gadi ar Python).
+* Uzturēja Azure DevOps un CI/CD procesus.
+* Strādāja ar Microsoft SQL Server datu bāzēm.
+* Liela pieredze automatizētajā testēšanā.
+
+PRASMES:
+* Programmēšana: Python (3 gadi), C#, JavaScript
+* Mākoņpakalpojumi: Microsoft Azure (Pamatzināšanas)
+* Datu Bāzes: SQL Server, MySQL
+* DevOps: Azure Pipelines, Git, TDD
+* Valodas: Latviešu (Dzimtā), Angļu (Labas)
+
+IZGLĪTĪBA:
+Informācijas Tehnoloģiju Bakalaurs | Latvijas Universitāte

@@ -1,0 +1,22 @@
+VĀRDS: Pēteris Ozols
+KONTAKTS: peteris.ozols@email.com | +371 22XXXXXX
+
+KOPSAVILKUMS:
+10 gadu pieredze projektu vadībā un web attīstībā, specializējies front-end tehnoloģijās. Lieliska komunikācija un komandas darba prasmes.
+
+PIEREDZE:
+Vecākais Web Izstrādātājs | Agency Digital (2015 - Pašlaik)
+* Vadīja 5 web projektus, kas izmantoja JavaScript (React) un PHP.
+* Atbildēja par klientu saskarnes (UI/UX) izstrādi.
+* Pārvaldīja kodu repozitorijus, izmantojot Git.
+* Apmācīja jaunos darbiniekus.
+
+PRASMES:
+* Programmēšana: JavaScript (8 gadi), PHP, HTML/CSS
+* Mākoņpakalpojumi: Nav
+* Datu Bāzes: N/A (Galvenokārt front-end)
+* DevOps: Git, Webpack
+* Valodas: Latviešu (Lietpratīgs), Angļu (Sarunvaloda)
+
+IZGLĪTĪBA:
+Uzņēmējdarbības Bakalaurs | Rīgas Ekonomikas Skola (SSE Riga)
